@@ -12,6 +12,7 @@ st.subheader("Summarize URL")
 ##
 ## Groq API key and URL
 with st.sidebar:
+    ## groq api key
     groq_api_key = st.text_input("Groq API Key", value="", type="password")
 
 generic_url = st.text_input("URL", label_visibility="collapsed")
