@@ -1,0 +1,11 @@
+
+streamlit
+validators
+langchain
+langchain-core
+langchain-classic
+langchain-community
+langchain-groq
+unstructured
+youtube-transcript-api
+pytube
